@@ -1,0 +1,157 @@
+/* GLOBAL STYLES */
+/* BASIC */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #0367d6, #4db5ff);
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.links a {
+    color: #fff;
+    background: transparent;
+    margin: 8px;
+    padding: 10px 15px;
+    border: 1.5px solid #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.links a:hover {
+    background: #fff;
+    color: #0367d6;
+}
+
+/* SECTIONS */
+section {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+h2 {
+    font-size: 28px;
+    border-left: 4px solid #0367d6;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+/* SERVICES */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* SKILLS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* EXPERIENCE, PROJECTS, EDUCATION */
+.exp-card, .project-card, .edu-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.project-card ul, .exp-card ul {
+    margin-left: 20px;
+}
+
+/* CERTIFICATIONS */
+.cert-list {
+    list-style: square;
+    margin-left: 20px;
+}
+
+/* CONTACT FORM */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+    font-size: 15px;
+}
+
+.contact-form button {
+    padding: 12px;
+    border: none;
+    background: #0367d6;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #004c9e;
+}
+
+/* FOOTER */
+footer {
+    background: #0367d6;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
